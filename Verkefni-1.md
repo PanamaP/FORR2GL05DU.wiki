@@ -38,3 +38,8 @@ Hvaða hlutir tilheyrir hverjum
 v.	Inspector
 
 Sér um að sýna upplýsingar um staka hluti, getur einnig breytt hlutunum þar.
+
+
+
+### Myndband að Neðan
+[![](http://img.youtube.com/vi/8FMvnmg2SeA/0.jpg)](http://www.youtube.com/watch?v=8FMvnmg2SeA "")
